@@ -1,4 +1,4 @@
-# Órbita — la industria espacial en cifras
+# Órbita: la industria espacial en cifras
 
 **Quién lanza al espacio, con qué fiabilidad, desde dónde y qué viene: 8.120 lanzamientos desde 1957 con datos de Launch Library 2.**
 
@@ -6,7 +6,7 @@
 
 ![Resumen de Órbita](docs/img/resumen.png)
 
-## En resumen
+## Resumen
 
 - **Problema:** el sector espacial ha pasado de 3 lanzamientos en 1957 a más de 300 al año, y seguir quién lanza, con qué fiabilidad y desde dónde exige cruzar muchas fuentes.
 - **Datos:** 8.120 lanzamientos, 350 agencias, 862 astronautas y 240 rampas de la API pública Launch Library 2, en SQLite y actualizados cada semana con GitHub Actions.
